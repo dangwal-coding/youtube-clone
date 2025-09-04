@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/bootstrap.css" />
+     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.7.2/css/all.css">
+    <style>
+        body {
+            background-color: #262323;
+        }
+
+        .navbar-icon {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 20px;
+            width: 20px;
+            cursor: pointer;
+            gap: 5px;
+        }
+
+        .navbar-icon span {
+            display: block;
+            height: 2px;
+            width: 100%;
+            background: #fff;
+            border-radius: 2px;
+            transition: 0.3s;
+        }
+
+        .prom {
+            display: flex;
+            align-items: center;
+            gap: 2px;
+        }
+
+        .fa-youtube {
+            font-size: 30px;
+            color: red;
+        }
+
+        .brand {
+            color: #fff;
+            font-size: 30%;
+            margin-left: 10%;
+        }
+
+        .name {
+            font-size: 50%;
+            color: white;
+        }
+
+        .search {
+            height: 60px;
+            width: 65%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: transparent !important;
+        }
+
+        .search-input {
+            width: 80%;
+            max-width: 500px;
+            border-radius: 25px;
+            border: none;
+            outline: none;
+            padding: 8px 40px 8px 20px;
+            background: rgb(255, 255, 255, 0.09);
+            color: #fff;
+            font-size: 18px;
+            transition: background 0.2s;
+        }
+
+        .search-input::placeholder {
+            color: #eee;
+            opacity: 0.5;
+        }
+
+        .search-icon {
+            position: relative;
+            left: -30px;
+            color: #fff;
+            cursor: pointer;
+            font-size: 18px;
+            z-index: 2;
+        }
+
+        .fa-microphone {
+            color: #fff;
+            background-color: #323131;
+            height: 30px;
+            display: flex;
+            font-size: 20px;
+            border-radius: 50%;
+            justify-content: center;
+            align-items: center;
+            width: 30px;
+        }
+
+        .create {
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12%;
+        }
+
+        .create-2-1 {
+            background-color: #323131;
+            height: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 30px;
+            width: 100%;
+            font-size: 20px;
+        }
+
+        .create-2 {
+            background-color: #323131;
+            border-radius: 10px;
+            padding: 3px;
+        }
+
+        ::-webkit-scrollbar {
+            width: 12px;
+            background: transparent;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #888686;
+            border-radius: 8px;
+            min-height: 40px;
+            border: 3px solid #262323;
+            /* background color jaisa border */
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #606060;
+        }
+
+        ::-webkit-scrollbar-button:single-button:vertical:decrement {
+            background: transparent;
+            height: 16px;
+            display: block;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: 10px;
+            background-image: url("data:image/svg+xml;utf8,<svg width='8' height='8' xmlns='http://www.w3.org/2000/svg'><polygon points='0,8 4,0 8,8' fill='%23888686'/></svg>");
+        }
+
+        ::-webkit-scrollbar-button:single-button:vertical:increment {
+            background: transparent;
+            height: 30px;
+            display: block;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: 10px;
+            background-image: url("data:image/svg+xml;utf8,<svg width='8' height='8' xmlns='http://www.w3.org/2000/svg'><polygon points='0,0 4,8 8,0' fill='%23888686'/></svg>");
+        }
+
+        ::-webkit-scrollbar-corner {
+            background: transparent;
+        }
+
+        ul {
+            margin-top: -40px;
+            margin-left: -20px;
+            color: #fff;
+        }
+
+        li {
+            font-size: 20px;
+            text-align: left;
+            padding-left: 20px;
+            padding-bottom: 5px;
+        }
+
+        li:hover {
+            background-color: #5a5656;
+            border-radius: 10px;
+        }
+
+        .card {
+            background-color: #262323;
+            color: white;
+            border: none;
+            outline: none;
+        }
+
+        img {
+            height: 400px;
+        }
+
+        .sp {
+            margin-bottom: 40px;
+            margin-top: 8px;
+        }
+
+        .sub-ch {
+            position: sticky;
+            top: 0;
+            background: #262323;
+            z-index: 1;
+            margin-bottom: 8px;
+        }
+        .sub-ch >img{
+            margin-left: 8px;
+            margin-top: 1rem;
+            height: 80px;
+            width: 80px;
+            border-radius: 50px;
+        }
+        h5{
+       margin-left: 8px;
+        }
+    </style>
+    <title>(61) Youtube</title>
+</head>
+
+<body>
+    <!--OuterBox-->
+    <div class="container-fluid">
+        <!--toheader-->
+        <div class="row" style="height: 8vh;">
+            <div class="col-2 prom">
+                <div class="navbar-icon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+               <div class="brand">
+              <i class="fa-brands fa-youtube">
+                <a href="index.html" style="text-decoration: none;"><span class="name">Youtube</span></i
+              ></a>
+            </div>
+            </div>
+            <div class="col-6 search">
+                <input type="search" class="search-input" placeholder="Search...">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <i class="fa-solid fa-microphone"></i>
+            </div>
+            <div class="col-2 create">
+                <div class="create-2-1"><i class="fa-solid fa-plus" style="margin-top: 4px; margin-right:6px;"></i>
+                    Create</div>
+                <div class="create-2"><i class="fa-solid fa-bell"></i></div>
+                <div class="create-2"><i class="fa-solid fa-user"></i></div>
+            </div>
+            <!--toheader end-->
+            <!--main start-->
+            <div class="row " style="height: 91vh;">
+                <div class=" col-2 col-sm-4 col-md-4 col-lg-2 h-100" style="overflow: auto">
+                    <ul class="pt-5" type="none">
+                        <li class="pt-2 my-2">
+                            <a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Home</a>
+                        </li>
+                        <li class="pt-2 my-2">
+                            <a href="Shorts.html" class="nav-link"><i class="fa-regular fa-heart"></i></i> Shorts</a>
+                        </li>
+                        <li class="pt-2 my-2">
+                            <a href="subscribe.html" class="nav-link"><i class="fa-solid fa-file-video"></i>
+                                Subscribe</a>
+                        </li>
+                        <hr style="color:#fff;">
+
+                        <p style="font-size: 20px;">You ></p>
+
+
+                        <li class="pt-2 my-2">
+                            <a href="history.html" class="nav-link"><i class="fa-solid fa-clock-rotate-left"></i> History</a>
+                        </li>
+                        <li class="pt-2 my-2">
+                            <a href="#" class="nav-link"><i class="fa-solid fa-list"></i> playlists</a>
+                        </li>
+                        <li class="pt-2 my-2">
+                            <a href="#" class="nav-link"><i class="fa-solid fa-video"></i> Your videos</a>
+                        </li>
+                        <li class="pt-2 my-2">
+                            <a href="#" class="nav-link"><i class="fa-solid fa-clock"></i> Watch Later</a>
+                        </li>
+                        <li class="pt-2 my-2">
+                            <a href="#" class="nav-link"><i class="fa-solid fa-thumbs-up"></i></i> Like video</a>
+                        </li>
+                        <hr style="color:#fff;">
+                        <p style="font-size: 20px;">Subscriptions</p>
+                        <li class="pt-2 my-2">
+                            <a href="#" class="nav-link"><i class="fa-solid fa-circle"></i> Channel 1</a>
+                        </li>
+                        <li class="pt-2 my-2">
+                            <a href="#" class="nav-link"><i class="fa-solid fa-circle"></i> Channel 2</a>
+                        </li>
+                        <li class="pt-2 my-2">
+                            <a href="#" class="nav-link"><i class="fa-solid fa-circle"></i> Channel 3</a>
+                        </li>
+                        <li class="pt-2 my-2">
+                            <a href="#" class="nav-link"><i class="fa-solid fa-bars"></i></i> All Subscriptions</a>
+                        </li>
+                    </ul>
+
+                </div>
+                <div class="col-10 col-sm-8 col-md-8 col-lg-10 h-100 " style="overflow: auto">
+                    <!--channel name and logo's code start-->
+                    <div class="row sub-ch">                        
+                        <div class="col sub-ch">
+                             <h5 class="card-title mt-2" style="color: #fff;">
+                             Latest  
+                             </h5>
+                        </div>
+
+                    </div>
+                    <!--channel name and logo's code end-->
+                    
+                    <div class="row">
+                        <div class="col">
+                            <div class="row-12">
+                                <div class="col h-100">
+
+                                </div>
+                                <!--subs card start here-->
+                                <div class="col sp">
+                                    <div class="card h-100">
+                                        <a href="video.html"><img src="img/image.png" class="card-img-top"
+                                                alt="..." /></a>
+                                        <div class="card-body">
+                                            <h5 class="card-title">Html Tutorials</h5>
+                                            <p class="card-text">
+                                                This is a wider card with supporting text below as a
+                                                natural lead-in to additional content. This content is a
+                                                little bit longer.
+                                            </p>
+                                        </div>
+                                        <div class="card-footer">
+                                            <small class="text-body-secondary">Last updated 3 mins ago</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--subs card end here-->
+                                <div class="col sp">
+                                    <div class="card h-100">
+                                       <a href="video.html"><img src="img/image.png" class="card-img-top"
+                                                alt="..." /></a>
+                                        <div class="card-body">
+                                            <h5 class="card-title">Card title</h5>
+                                            <p class="card-text">
+                                                This is a wider card with supporting text below as a
+                                                natural lead-in to additional content. This content is a
+                                                little bit longer.
+                                            </p>
+                                        </div>
+                                        <div class="card-footer">
+                                            <small class="text-body-secondary">Last updated 3 mins ago</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--page startr-->
+                                <div class="col sp">
+                                    <div class="card h-100">
+                                       <a href="video.html"><img src="img/image.png" class="card-img-top"
+                                                alt="..." /></a>
+                                        <div class="card-body">
+                                            <h5 class="card-title">Card title</h5>
+                                            <p class="card-text">
+                                                This is a wider card with supporting text below as a
+                                                natural lead-in to additional content. This content is a
+                                                little bit longer.
+                                            </p>
+                                        </div>
+                                        <div class="card-footer">
+                                            <small class="text-body-secondary">Last updated 3 mins ago</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--page end-->
+                                <!--page startr-->
+                                <div class="col sp">
+                                    <div class="card h-100">
+                                       <a href="video.html"><img src="img/image.png" class="card-img-top"
+                                                alt="..." /></a>
+                                        <div class="card-body">
+                                            <h5 class="card-title">Card title</h5>
+                                            <p class="card-text">
+                                                This is a wider card with supporting text below as a
+                                                natural lead-in to additional content. This content is a
+                                                little bit longer.
+                                            </p>
+                                        </div>
+                                        <div class="card-footer">
+                                            <small class="text-body-secondary">Last updated 3 mins ago</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--page end-->
+                                <!--page startr-->
+                                <div class="col sp">
+                                    <div class="card h-100">
+                                       <a href="video.html"><img src="img/image.png" class="card-img-top"
+                                                alt="..." /></a>
+                                        <div class="card-body">
+                                            <h5 class="card-title">Card title</h5>
+                                            <p class="card-text">
+                                                This is a wider card with supporting text below as a
+                                                natural lead-in to additional content. This content is a
+                                                little bit longer.
+                                            </p>
+                                        </div>
+                                        <div class="card-footer">
+                                            <small class="text-body-secondary">Last updated 3 mins ago</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--page end-->
+                                <!--page startr-->
+                                <div class="col sp">
+                                    <div class="card h-100">
+                                       <a href="video.html"><img src="img/image.png" class="card-img-top"
+                                                alt="..." /></a>
+                                        <div class="card-body">
+                                            <h5 class="card-title">Card title</h5>
+                                            <p class="card-text">
+                                                This is a wider card with supporting text below as a
+                                                natural lead-in to additional content. This content is a
+                                                little bit longer.
+                                            </p>
+                                        </div>
+                                        <div class="card-footer">
+                                            <small class="text-body-secondary">Last updated 3 mins ago</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--page end-->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--main end-->
+        </div>
+        <!--outer end-->
+        <script src="js/bootstrap.bundle.js"></script>
+</body>
+
+</html>
